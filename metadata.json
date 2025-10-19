@@ -1,0 +1,5 @@
+{
+  "name": "AI Medical Analysis Simulator",
+  "description": "An AI-powered tool to simulate medical analysis from user-uploaded images, documents, and queries. It provides differential diagnoses, treatment plans, and risk assessments for educational and development purposes.",
+  "requestFramePermissions": []
+}
